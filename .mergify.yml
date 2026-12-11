@@ -8,3 +8,5 @@ pull_request_rules:
       - base=main
     actions:
       queue: {}
+conflict_resolvers:
+  - auto: true
